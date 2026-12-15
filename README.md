@@ -187,4 +187,4 @@ Python · Ultralytics YOLOv8 · PyTorch · OpenCV · Google Colab (Tesla T4) · 
 
 Carried out from March to June 2024 as an internship at the Unité de Recherche et de Développement de Sidi Bel Abbès (URD-ES) and as a multidisciplinary project at ESI-SBA (2023/2024).
 
-**Supervisors:** M. Mohammed Elarbi Boudihir, M. Mamdouh Talbi, M. Abdelghani Si Abdelhadi.
+**Supervisor:** M. Mohammed Elarbi Boudihir.
