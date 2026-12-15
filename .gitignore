@@ -1,0 +1,53 @@
+# --- Secrets / credentials ---
+kaggle.json
+.kaggle/
+*.env
+.env*
+
+# --- Project report (kept private) ---
+RapportVersionFinale.pdf
+*.pdf
+*.docx
+
+# --- Raw screenshots (curated copies live in docs/images/) ---
+/2026-*.jpg
+/338638*.png
+
+# --- Datasets ---
+datasets/
+weapon-detection/
+weapon-detection.zip
+*.zip
+
+# --- Videos ---
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# --- Training runs / predictions (final figures are in docs/images/) ---
+runs/
+/train/
+/train[0-9]*/
+results/*
+!results/best27-photo/
+
+# --- Weights: only the two models used by the scripts are versioned ---
+trainedModels/*
+!trainedModels/best25.pt
+!trainedModels/best27.pt
+*.onnx
+*.engine
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/

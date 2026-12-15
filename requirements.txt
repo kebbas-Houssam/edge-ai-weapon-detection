@@ -1,0 +1,3 @@
+# Training & inference (version used in the Colab training notebook: 8.2.16)
+ultralytics>=8.2.16
+opencv-python
